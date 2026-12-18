@@ -1,0 +1,19 @@
+{
+  "compilerOptions": {
+    "jsx": "react",
+    "experimentalDecorators": false,
+    "emitDecoratorMetadata": true,
+    "strict": false,
+    "moduleResolution": "node",
+    "module": "commonjs",
+    "target": "es2015",
+    "skipLibCheck": false,
+    "noImplicitAny": false,
+    "preserveConstEnums": false,
+    "strictPropertyInitialization": false,
+    "esModuleInterop": true,
+    "resolveJsonModule": false,
+    "sourceMap": false,
+    "outDir": "./dist"
+  }
+}
